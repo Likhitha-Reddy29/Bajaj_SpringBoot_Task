@@ -1,0 +1,7 @@
+com/example/bfhl/GenerateWebhookResponse.class
+com/example/bfhl/Submission.class
+com/example/bfhl/SubmissionRepository.class
+com/example/bfhl/GenerateWebhookRequest.class
+com/example/bfhl/BfhlJavaQualifierApplication.class
+com/example/bfhl/SubmissionRequest.class
+com/example/bfhl/BfhlProps.class
